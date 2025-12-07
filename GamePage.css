@@ -1,0 +1,248 @@
+body
+{
+    margin: 0;
+}
+
+.btn
+{
+    appearance: none;
+    border: 0;
+    cursor: pointer;
+    min-height: 44px;
+    padding: 44px;
+    padding: 14px 18px;
+    border-radius: 0px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    color: green;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: transform .15s ease, box-shadow .2s ease, outline-colour .2s ease, background-color .2s ease;
+    display: inline;
+}
+
+#buttons
+{
+    display: none;
+}
+
+.overlay-text
+{
+    position: absolute;
+    top: 20%;
+    left:20%;
+    transform: translate(-50%, -50%);
+    color: red;
+}
+
+.btn.btn:hover
+{
+    box-shadow: 0,0 18px;
+    background: rgba(42, 179, 255, .55);
+}
+
+.btn.blue
+{
+    outline: 2px solid rgba(42, 179, 255, .55);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+button
+{
+    border: 0;
+    padding: 8px 12px;
+    border-radius: 100 px;
+    margin: 0 0 6px;
+}
+
+#serve
+{
+    background: #222;
+    color: #fff;
+}
+
+#pourHint
+{
+    font-size: 12px;
+    opacity: .8;
+    margin-top: 6px;
+}
+
+.glass-panel
+{
+    background: rgba(37, 35, 35, 0.493); /* transparent white tint */
+    backdrop-filter: blur(10px);           /* frosted glass blur */
+    -webkit-backdrop-filter: blur(10px);   /* Safari support */
+    border-radius: 60px;
+    box-shadow: 0 0 30px rgba(3, 247, 36, 0.986); /* soft glow */
+}
+
+.overlay-text.glass-panel 
+{
+    top: 80px;            /* brings down from the top */
+    left: 20px;           /* sits on the left side */
+    transform: none;      /* not centering */
+    width: 260px;
+    padding: 20px 18px;
+    color: #ffffff;       /* white text on glass */
+} 
+
+/*  score/health rows */
+.overlay-text.glass-panel div 
+{
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+/* inside HUD */
+.overlay-text .buttons 
+{
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+#fadeScreen
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #436228;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 3aaaa ease;
+}
+
+#fadeCornerText 
+{
+    position: absolute;
+    bottom: 25px;
+    right: 30px;
+    font-size: 100px;
+    font-weight: 600;
+    color: #FDE581;   /* Loki green mint */
+    text-shadow: 0px 0px 8px #50ff9f;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    font-family: 'Trebuchet MS', sans-serif;
+      /* bubble effect */
+    font-family: "Comic Sans MS", "Segoe UI Rounded", "Quicksand", sans-serif;
+    letter-spacing: 1.5px;
+
+    /* bubble shine effect */
+    text-shadow:
+        0px 0px 4px #aaffcc,
+        2px 2px 0px rgba(255,255,255,0.4),
+        -2px -2px 0px rgba(0,0,0,0.15);
+
+    transition: opacity 0.4s ease;
+    }
+
+@keyframes dotPulse {
+    0%   { content: "."; }
+    33%  { content: ".."; }
+    66%  { content: "..."; }
+    100% { content: "."; }
+}
+
+#balance-board 
+{
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 999;
+  pointer-events: none; /* HUD ignores mouse */
+  box-shadow: 0 0 100px rgba(241, 145, 1, 0.973); /* soft glow shadow */
+  margin: 60px auto;
+}
+
+
+.bb-frame
+{
+    background:#502B0F;
+    border-radius: 16px;
+    padding: 20px 24px;       
+    min-width: 400px;
+    width: 260px;
+    min-height: 200px; 
+    border-radius: 18px;
+    color: #f5f5f5;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    box-shadow: 
+    0, 0, 0, 2px rgba(255, 255, 255, 0.699),
+    0 8px 18px rgba(0,0,0,0.7);
+    position: relative;
+    overflow: hidden;
+     
+}
+.bb-frame::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px dashed rgba(134, 226, 13, 0.952);
+  border-radius: 16px;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.bb-title
+{
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    color: #f5f5f5;
+    opacity: 0.9;
+}
+
+.bb-bar-outer
+{
+    width: 100%;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 6px 0;
+}
+
+.bb-bar-inner
+{
+    height: 100%;
+    width: 50%;
+    background: linear-gradient(90deg, #9be15d, #00e3ae);
+    box-shadow: 0 0 8px rgba(0, 227, 174, 0.6);
+    transition: width 0.25s ease, background 0.25s ease, box-shadow 0.25 ease;
+}
+
+#bb-value-text {
+  font-weight: bold;
+  opacity: 1;
+}
+
+/*Loki's choice buttons*/
+
+.choice-box
+{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    padding: 16px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0, 3);
+    font-family: system-ui, sans-serif;
+    display: none;
+    z-index: 9999;
+}
+
+.choice-box button
+{
+    margin: 6px;
+    padding:  8px 14px;
+    cursor: pointer;
+}

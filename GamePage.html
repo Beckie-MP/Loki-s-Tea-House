@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="GamePage.css" />
+</head>
+<body>
+    <!-- glass-panel  -->
+    <div class="overlay-text glass-panel">
+        <div>Score: <p id="Score">5</p></div>
+        <div>Hlealth: <p id="Health">20</p></div>
+        <nav class="buttons">
+            <button id="servebtn" class="btn blue" onclick="ServeTea()" document.location='./GamePage.html'>Serve Tea</button>
+            <button id="helpbtn" class="btn red" onclick="Hint()" document.location='./GamePage.html'>Hint</button>
+        </nav>
+    </div>
+
+   <div id="balance-board">
+  <div class="bb-frame">
+    <div class="bb-title">Loki’s Balance</div>
+    <div class="bb-runes">
+      <span>ᚱ</span><span>ᚢ</span><span>ᚾ</span><span>ᛖ</span>
+    </div>
+    <div class="bb-bar-outer">
+      <div class="bb-bar-inner" id="bb-fill"></div>
+    </div>
+    <div class="bb-value">
+      <span id="bb-value-text">50</span> / 100
+    </div>
+
+</div>
+</div>
+
+<div id="choiceBox" class="choice-box">
+    <p>A customer appears. What does Loki do?</p>
+    <button id="btnServe">Serve customer</button>
+    <button id="btnIgnore">Ignore customer</button>
+</div>
+
+<div id="choiceBox2" class="choice-box2">
+    <button id="btnChat">Chat to customer</button>
+    <button id="btnRude">Be rude to customer</button>
+</div>
+
+<div id="godTaskBox" class="choice-box">
+    <button id="btnSpecialAction">Loki's god task</button>
+</div>
+
+    
+
+    <div id="fadeScreen"></div>
+    <div id="fadeCornerText">Ascending</div>
+    <audio id="stairsSound" src="Web Module/Resources/Images/Sounds/up-squeaky-stairs-31968.mp3"></audio>
+    <script>
+        function ServeTea()
+        {
+            alert ("Tea Served. Don’t lose that momentum, kid.")
+            document.location='./GamePage.html'
+        }
+    </script>
+
+    <script>
+        function Hint()
+        {
+            alert ("Here’s your hint. Try not to make me regret it.")
+            document.location='./GamePage.html'
+        }
+    </script>
+    <script async src="https://unpkg.com/es-module-shims@1.8.0/dist/es-module-shims.js"></script>
+
+    <script type="importmap">
+        {
+        "imports": {
+            "three": "https://unpkg.com/three@0.169.0/build/three.module.js"
+        }
+        }
+    </script>
+
+    <script type="module" src="./Game.js"></script>
+    <script src="eventhandler.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sebastian's Tea Rush Game</title>
+    <style>
+         body 
+        {
+            background-color: #c0c0c0;
+            background-size: auto 95vh, cover;
+            background-attachment: scroll, fixed; /* Dante scrolls, van stays fixed*/
+            color: #a80016;
+            font-family: Gothic, sans-serif;
+            text-align: center;
+        }
+
+        button
+        {
+            background-color: #e2192b; /* red base */
+            color: #fff;
+            border: none;
+            padding: 14px 22px;
+            font-style: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            letter-spacing: 1px;
+            transition: background-color .25s ease;
+        }
+        /* hover glow */
+        button:hover
+        {
+            background-color: #ff3344; /* brighter red */
+            box-shadow: 0 0 10px #ff3344, 0 0 24px #ff3344;
+            transform: scale(1.05);
+        }
+
+         .btn:hover
+        { 
+            transform:translateY(-2px); 
+        }
+
+        .btn.red
+        {
+            color:#ffe9ec;
+            outline:2px solid rgba(226,25,43,.65);
+        }
+        .btn.red:hover
+        {
+            box-shadow:0 0 20px rgba(226,25,43,.6);
+            background:rgba(226,25,43,.08);
+        }
+   
+
+    </style>
+</head>
+<body>
+    <h1>Sebastian's Tea Rush Game</h1>
+   
+    <div>
+        <button class="btn red" onclick="contactHQ()" document.location='./GamePage.html'>Contact HQ</button>
+    </div>
+    
+    <script>
+          function contactHQ()
+        {
+            alert ("This tea won't save your soul, but it might buy it a few minutes.")
+            document.location='./GamePage.html'
+            
+        }
+</script>
+
+</body>
+
+
+
+
+</html>
